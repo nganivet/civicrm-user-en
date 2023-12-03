@@ -1,12 +1,17 @@
 # Where
+"Where" is how you build filters from the data selected above. You need to select the type of data to filter on and provide a comparison. You're saying something like "where the contact type equals individual" or "where the email does not contain .org"
 
 Put a short 1 - 2 sentence summary of function that will appear in-app on a popup (?) right after the Search For label.
 
 Provide a screenshot showing where on the SearchKit page this clause is.
 
+![SearchKit where img](../../img/SK-where.png)
+
 ## Description
 
+
 Explain the options and what they do to the search results, for example, list each option available in a dropdown and say what each will do, or if list is variable and too long, explain in more abstract terms.
+
 
 ## Option Details
 
