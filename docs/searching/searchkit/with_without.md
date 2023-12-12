@@ -6,7 +6,7 @@ Provide a screenshot showing where on the SearchKit page this clause is.
 
 ## Description
 
-When you include more than one type of information (referred to as 'entities'), it's known as a join. In the user interface it is represented with the options "with (optional)", "with (required)" or "without". 
+To include more than one type of information or entity, , it's known as a join. In the user interface it is represented with the options "with (optional)", "with (required)" or "without". 
 
 ![Join options](../../img/search_kit_join_options.png)
 
