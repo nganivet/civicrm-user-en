@@ -1,13 +1,12 @@
 # Tags
 
-Put a short 1 - 2 sentence summary of function that will appear in-app on a popup (?) right after the Search For label.
+Tag is where you can add one or several tag(s) to your search and modify the colour.
 
-Provide a screenshot showing where on the SearchKit page this clause is.
+![Adding a tag](../../img/SearchKit_Save_Tags.png)
 
 ## Description
 
-Explain the options and what they do to the search results, for example, list each option available in a dropdown and say what each will do, or if list is variable and too long, explain in more abstract terms.
+Tag is where you can add one or several tag(s) to your search. It allows you to categorize your different searches and find them accordingly in your database. Examples: vegetarian, musician. You can also modify the colour of a tag, by clicking on the suggested  colour-square.
 
 ## Option Details
 
-If the section being described has a long list of options that have a one sentence description in the UI then probably start by just listing all of those options in an unordered list.
