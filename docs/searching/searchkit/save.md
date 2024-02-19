@@ -1,7 +1,7 @@
 # Save
 
 When creating a new search, the Save Button allows user to save the new search to the Saved Searches page
-![Save Button](../../img/searchkit_save_button.png)
+![Save Button](../../img/Searchkit_Save_Button.png)
 
 ## Description
 
