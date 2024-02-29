@@ -236,9 +236,9 @@ Note that you can also use the Advanced Search in conjunction with
 available in Advanced earch. For example, you could find all event
 attendances from contacts that are also members.
 
-## The 'search-action' workflow
+## Search Results Actions
 
-After you retrieve your search results, you can perform a number of
+After your search results are displayed, you can perform a number of
 actions. An Actions box appears above the results. You can select either
 all records or specific records, then carry out an action with the
 selected records. Different actions are covered in more detail in the
