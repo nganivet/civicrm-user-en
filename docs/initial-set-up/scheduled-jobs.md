@@ -218,7 +218,7 @@ Rebuilds the [smart group](../organising-your-data/smart-groups.md) cache. This 
 
 ### Job.mail_report {:#job_mail_report}
 
-Generates and sends a copy of the specified report instance to the email addresses configured in that instance's Report Settings.
+Generates and sends a copy of the specified report instance to the email addresses configured in that instance's Report Settings.  You'll need a separate job for each report instance.
 
 * Name of scheduled job created by default: Mail Reports
 * Recommended frequency: daily
