@@ -1,6 +1,6 @@
 # With (Optional) / With (Required) / Without 
 
-Provide a screenshot showing where on the SearchKit page this clause is.
+![Clause location](../../img/search-kit/with-without-clause-location.png)
 
 ## Description
 
@@ -10,15 +10,22 @@ The additional entity's rows are joined to the existing rows from the starting e
 
 Which option is chosen to join the entities affects how many and which rows are returned. Sometimes you might join to additional entities just in order to restrict the rows, such as getting just the contacts who have bought tickets for the Annual General Meeting, or all those who have not yet bought tickets.
 
+
 `With (optional)` treats the new entities as optional. Even if there is not a match, the rows from the earlier entity or entities will still be returned in the results. Contacts With (optional) Contact Addresses will return a row for a Contact that has no addresses, and all of that row's Contact Addresses fields will be empty/NULL.
+
+![Contact search](../../img/search-kit/with-without-contact-search)
 
 `With (required)` only returns rows in your search if there exists an additional entity for the earlier entity or entities in the search. For example, Contacts With (required) Contact Addresses will not return any rows for Contacts that do not have addresses, but does return a row for every combination of Contact and one of its addresses.
 
+![Search result](../../img/search-kit/with-without-without-result)
+
 `Without` only returns rows where the earlier entity or entities have no matching row in the new entity. For example, Contacts Without Contact Addresses will return a row for each Contact that has no Contact Address.
+
+![Additional entity](../../img/search-kit/with-without-additional-entity)
 
 Each additional entity you add to the search is 'joined' to the entities already selected. Your choice of 'With (optional)` / `With (required)` / `Without` determines if rows will be added to the search or removed. 
 
 
 ## Option Details
 
-If the section being described has a long list of options that have a one sentence description in the UI then probably start by just listing all of those options in an unordered list.
+To be provided later, under construction.
