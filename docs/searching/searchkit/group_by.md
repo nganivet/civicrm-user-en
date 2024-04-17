@@ -1,21 +1,25 @@
 # Group By 
 
-Use 'Group By' to categorize your data by one or more fields. This results in one row per value in those fields, and potentially counting, totalling or averaging numeric information or concatenating text data in other exposed fields.
+“Group By” is a feature that lets you organize data around one or more common elements of the entity selected. Upon executing the search, the results will display in one row per value of the “Group By” fields selected. 
 
-![Screenshot of group by option in Search Kit](../../img/search_kit_group_by.png)
+For example, searches of Contacts allow you to group results by **Created Date**, **Contact Subtype**, and **Location** information among other options. Searches of **Contributions** allow you to group results by **Contribution Date**, **Amount**, and **Payment Method** among other options.
+
+ ![Group by example](../../img/search-kit/group-by-01-group-results-by.png)
+
 
 ## Description
 
-'Group By' is a feature that lets you organize data around a common element (entity / thing). This feature is ideal for analyzing patterns and relationships within your data, such as counting, totalling or averaging numeric information or concatenating data in other fields. 
 
-For example, if you're looking at contacts and their addresses, you could for example group them by Contact ID.
+The “Group By” feature is ideal for analyzing patterns and relationships within your data, such as counting, totalling or averaging numeric information or concatenating data in other fields.
 
-![Example of a group by on Contact ID](../../img/search_kit_group_by_group_on_contact_id.png)
+For example, if you're looking at contacts and their addresses, you can group the results by **Country**.
 
-If you then also add the field Address ID to the result you will automatically count all addresses on a contact. This approach shows you how many addresses each contact has.
+![Group by Country example](../../img/search-kit/group-by-02-%20group-results-by-country.png)
 
-![Adding the count on Address ID](../../img/search_kit_group_by_add_field.png)
 
-## Option Details
+In this use case, the results will display a count of contacts per **Country**, as search results display one row per element selected.
 
-If the section being described has a long list of options that have a one sentence description in the UI then probably start by just listing all of those options in an unordered list.
+If you add more than one “Group By” option, additional rows will display upon clicking “Search” for the elements selected. For example, if you group results of your search by **Country** and “**Address (primary) State/Province**”, one row will display for each State/Province of data in the system. 
+
+You can drag search result columns left or right to change to display of the columns. If you change the order of the columns, you will need to click “Search” again for your results to display. 
+
