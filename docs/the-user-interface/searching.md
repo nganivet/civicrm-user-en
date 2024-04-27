@@ -16,7 +16,7 @@ In this introduction we will discuss at various level of detail:
 * **Full-text search** - how to search for something in all the available text fields in the database.
 * **Component search** - on searching within specific component entities like events, memberships, cases, contributions etc.
 * **Custom searches** - using the available custom made searches that can be from CiviCRM core or from one or more of your specific extensions.
-* **Search actions** - what you can do with the results of your search (or sometimes report).
+* **Search actions** - what you can do with the results of your search (or sometimes report).  Refer to [Search Result Actions](./search-results-actions/) for a description of the primary actions available based on the entity selected.
 * **The contact summary pop** - what you can see and change in the popup when hovering over a contact icon in your search results.
 * **The wildcard** - using "%" or "%_%" in your searches as a wildcard.
 * **Case sensitivity** - what you can do with upper or lower case in your search.
