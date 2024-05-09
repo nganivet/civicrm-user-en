@@ -218,7 +218,7 @@ CiviCRM will use the default From address defined here when sending automated em
 
 ![screenshot](../img/from_email.png)
 
-When users send an email using CiviCRM, their primary email address is used as the From address by default. However, they can also select one of the general email addresses defined here as an alternative.
+When users send an email using CiviCRM, their primary email address is used as the From address by default. However, they can also select one of the general email addresses defined here as an alternative. If you want to prevent users being able to send emails from their own Primary address and restrict it to only the "From Email Address Options" you can do so via the Outbound Mail settings at **Administer › System Settings › Outbound Email(SMTP/Sendmail)**
 
 ### Payment Processors
 
