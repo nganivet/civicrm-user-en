@@ -99,7 +99,9 @@ individual, check the "Share Address With" box. If their employer
 already exists in your database, you can select them from the quick
 search box that appears. Otherwise, you can create the employer's
 organisation record on the fly by selecting "New Organisation" from the
-"create new contact" drop-down.
+"create new contact" drop-down. Shared addresses are synchronized in
+both directions - if one changes, the other will be automatically
+updated.
 
 If a person pays you by credit card, the details used for Billing
 Address in credit card payments will be stored in the Billing location
