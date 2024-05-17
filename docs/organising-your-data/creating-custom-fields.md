@@ -198,9 +198,11 @@ When selected, a value must be provided for this field before the form can be su
 
 If you want a field to be required only when a user fills out a particular profile, you can leave this box unchecked and check the Required field later within the profile.
 
-### Is this Field Searchable?
+### Optimize for Search
 
-Makes the field appear in a panel of custom fields in CiviCRM's Advanced Search page. While you may be tempted to mark every field as searchable, doing so may unnecessarily clutter the Advanced Search custom field panel, when in fact certain fields will probably never be used in that way. You may toggle this option on or off at any time, so do not be overly concerned about arriving at a final decision when you first define a custom field.
+When selected, a database index will be created on the field, which helps speed up searches on this field significantly. However, it can require more storage and may slow down the system if the data is frequently updated. If the field is often used as a search criteria (including for smart groups), and index is recommended. On the other hand, for text fields which are often updated, and not often used for exact searches, then the index will most likely slow down the system and be an inefficient use of disk space.
+
+The behaviour of this field changed in CiviCRM 5.75. Prior to this, the field was called "is searchable?" and in addition to the database index, it also determined whether a field would be displayed in the Advanced Search and on Reports.
 
 ### Active
 
