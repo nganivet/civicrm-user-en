@@ -200,9 +200,9 @@ If you want a field to be required only when a user fills out a particular profi
 
 ### Optimize for Search
 
-When selected, a database index will be created on the field, which helps speed up searches on this field significantly. However, it can require more storage and may slow down the system if the data is frequently updated. If the field is often used as a search criteria (including for smart groups), and index is recommended. On the other hand, for text fields which are often updated, and not often used for exact searches, then the index will most likely slow down the system and be an inefficient use of disk space.
+When selected, a database index will be created on the field, which helps speed up searches on this field significantly. However, it can require more storage and may slow down the system if the data is frequently updated. If the field is often used as a search or smart group criteria, an index is recommended (ex: identifiers, values selected from a list). On the other hand, for text fields which are often updated, and not often used for exact searches (ex: notes or comments), then the index will most likely slow down the system and be an inefficient use of disk space.
 
-The behaviour of this field changed in CiviCRM 5.75. Prior to this, the field was called "is searchable?" and in addition to the database index, it also determined whether a field would be displayed in the Advanced Search and on Reports.
+The behaviour of this field changed in CiviCRM 5.75. Prior to this, the field was called "is searchable?" and in addition to the database index, it also determined whether a field would be displayed in the Advanced Search and on Reports. From 5.75 all fields are available in Advanced Search and Reports.
 
 ### Active
 
