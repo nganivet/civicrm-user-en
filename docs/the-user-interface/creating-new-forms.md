@@ -26,8 +26,6 @@ FormBuilder is excellent for when only a few fields are needed, such as in the i
 
 ### Configure the form settings
 
-![View form](../img/the-user-interface/form-builder/view-form.png)
-
   The form configuration screen can be broadly grouped into two parts:
     
   1. a configuration pane (left) that contains:
