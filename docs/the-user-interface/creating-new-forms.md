@@ -17,7 +17,8 @@ FormBuilder is excellent for when only a few fields are needed, such as in the i
 ## Build a Form
 
 ### Create the form
-   Go to **Administer > Customize Data and Screens > FormBuilder**
+
+Go to **Administer > Customize Data and Screens > FormBuilder**
 
 ![New form](../img/the-user-interface/form-builder/new-form.png)
 
@@ -26,20 +27,20 @@ FormBuilder is excellent for when only a few fields are needed, such as in the i
 
 ### Configure the form settings
 
-  The form configuration screen can be broadly grouped into two parts:
-    
-  1. a configuration pane (left) that contains:
-      * the title (required and visible on the form)
-      * the description (highly recommended for clarity)
-      * the permission required to access the form
-      * the url at which the form will be found (must start with `civicrm/`)
-      * a checkbox to add the form to the home dashboard
-      * a checkbox that allows placement to be configured using Contact Layout Editor
-  2. a layout pane (right) that contains:
-      * a display of what the form looks like 
-      * settings icons on the fields
-      * tabs to switch between the Form Layout and read-only auto-generated Markup
-      * a **Save** button
+The form configuration screen can be broadly grouped into two parts:
+
+1. a configuration pane (left) that contains:
+    * the title (required and visible on the form)
+    * the description (highly recommended for clarity)
+    * the permission required to access the form
+    * the url at which the form will be found (must start with `civicrm/`)
+    * a checkbox to add the form to the home dashboard
+    * a checkbox that allows placement to be configured using Contact Layout Editor
+2. a layout pane (right) that contains:
+    * a display of what the form looks like 
+    * settings icons on the fields
+    * tabs to switch between the Form Layout and read-only auto-generated Markup
+    * a **Save** button
 
   ![Configure the form](../img/the-user-interface/form-builder/configure-form.png)
 
@@ -98,10 +99,11 @@ You can get the exact field name needed by adding the filter on the form setup.
 If the field is already filtered (e.g receive date before this week) then the URL filter will further narrow down the results rather than replace the existing filter.
 
 The following formats are acceptable for dates:
-   - `receive_date=2021-09-23`
-   - `receive_date=20210923`
-   - `receive_date=20210923234040` (i.e. time is 23:40:40)
-   - `receive_date=this.month` (See [the list](../searching/relative-date-formats.md))
+
+- `receive_date=2021-09-23`
+- `receive_date=20210923`
+- `receive_date=20210923234040` (i.e. time is 23:40:40)
+- `receive_date=this.month` (See [the list](../searching/relative-date-formats.md))
 
 ## Using URL parameters to set defaults in submission forms
 
