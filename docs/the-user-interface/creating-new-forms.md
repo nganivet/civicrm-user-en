@@ -5,21 +5,21 @@ CiviCRM ships with an extension that allows you to create your own forms.
 The extension is called FormBuilder (also known as Afform) and can be enabled
 on the extensions page if not already installed.
 
-![Enable FormBuilder.png](../img/the-user-interface/form-builder/enable-form-builder.png)
+![Enable FormBuilder](../img/the-user-interface/form-builder/enable-formbuilder.png)
 
 Once enabled, a FormBuilder link will appear in the menu under
 **Administer > Customize Data and Screens**.
 
 FormBuilder is excellent for when only a few fields are needed, such as in the image below that depict embedded form on a main dashboard that quickly creates and assigns activities of a particular type (i.e. schedule a phone call). The user only needs to enter the contacts involved, but has the option to add a subject and details.
 
-![activity_dashlet.png](../img/the-user-interface/form-builder/activity-dashlet.png)
+![Activity dashlet](../img/the-user-interface/form-builder/activity-dashlet.png)
 
 ## Build a Form
 
 1. ### Create the form
    Go to **Administer > Customize Data and Screens > FormBuilder**
 
-![new form.png](../img/the-user-interface/form-builder/new-form.png)
+![New form](../img/the-user-interface/form-builder/new-form.png)
 
 !!! Note
   Currently, only activity and contact related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
@@ -34,7 +34,7 @@ FormBuilder is excellent for when only a few fields are needed, such as in the i
       * a checkbox to add the form to the home dashboard
       * a checkbox that allows placement to be configured using Contact Layout Editor
   
-  ![view line](../img/the-user-interface/form-builder/view-form.png)
+  ![View form](../img/the-user-interface/form-builder/view-form.png)
 
     2. a layout pane (right) that contains:
       * a display of what the form looks like 
