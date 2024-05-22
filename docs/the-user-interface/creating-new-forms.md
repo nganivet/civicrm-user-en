@@ -67,11 +67,11 @@ Click on the layout elements to:
 
 ![Field settings](../img/the-user-interface/form-builder/field-settings.png)
 
-The html elements also have options
+The html elements also have options:
 
 ![Container](../img/the-user-interface/form-builder/container.png)
 
-to customize the look and overlal layout of the form:
+To customize the look and overall layout of the form:
 
 ![Art](../img/the-user-interface/form-builder/art.png)
 
