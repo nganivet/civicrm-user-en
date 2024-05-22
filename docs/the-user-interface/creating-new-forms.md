@@ -16,27 +16,28 @@ FormBuilder is excellent for when only a few fields are needed, such as in the i
 
 ## Build a Form
 
-1. ### Create the form
+### Create the form
    Go to **Administer > Customize Data and Screens > FormBuilder**
 
 ![New form](../img/the-user-interface/form-builder/new-form.png)
 
 !!! Note
-  Currently, only activity and contact related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
+    Currently, only activity and contact related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
 
-2. ### Configure the form settings
+### Configure the form settings
+
+![View form](../img/the-user-interface/form-builder/view-form.png)
+
   The form configuration screen can be broadly grouped into two parts:
-    1. a configuration pane (left) that contains:
+    
+  1. a configuration pane (left) that contains:
       * the title (required and visible on the form)
       * the description (highly recommended for clarity)
       * the permission required to access the form
       * the url at which the form will be found (must start with `civicrm/`)
       * a checkbox to add the form to the home dashboard
       * a checkbox that allows placement to be configured using Contact Layout Editor
-  
-  ![View form](../img/the-user-interface/form-builder/view-form.png)
-
-    2. a layout pane (right) that contains:
+  2. a layout pane (right) that contains:
       * a display of what the form looks like 
       * settings icons on the fields
       * tabs to switch between the Form Layout and read-only auto-generated Markup
@@ -44,7 +45,7 @@ FormBuilder is excellent for when only a few fields are needed, such as in the i
 
   ![Configure the form](../img/the-user-interface/form-builder/configure-form.png)
 
-3. ### Build the form
+### Build the form
 On the left configuration pane, there are two tabs. The second tab displays the content, determined by which contact type or activtiy was chosen, that can be added to the form. Drag and drop the desired fields into the layout pane on the right, where they can be ordered and customized.
 
 ![Build the layout](../img/the-user-interface/form-builder/build-layout.png)
