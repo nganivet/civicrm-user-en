@@ -86,7 +86,7 @@ nav:
           - 'Example: Create a filterable public Membership List with Logo Grid': 'searching/searchkit/example-membership-listing.md'
           - 'Example: Create a List of Donor Members to Invite': 'searching/searchkit/example-donor-members-to-invite.md'
 - Customising the user interface:
-    - 'Form Builder' : 'the-user-interface/creating-new-forms.md'
+    - 'FormBuilder' : 'the-user-interface/creating-new-forms.md'
     - 'Menu, dashboard and dashlets': 'the-user-interface/menu-dashboard-and-dashlets.md'
 - Organising your data:
     - 'Overview': 'organising-your-data/overview.md'
