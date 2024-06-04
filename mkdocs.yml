@@ -79,7 +79,6 @@ nav:
           - 'Description': 'searching/searchkit/description.md'
           - 'Expires': 'searching/searchkit/expires.md'
           - 'Tags': 'searching/searchkit/tags.md'
-          - 'FormBuilder': 'searching/searchkit/formbuilder-integration.md'
           - 'Relative Date Formats': 'searching/relative-date-formats.md'
           - 'Example: Create a Soft Credit Search and Display': 'searching/searchkit/soft-credit-example.md'
           - 'Example: Create an Upcoming Events Form': 'searching/searchkit/example-upcoming-events.md'
