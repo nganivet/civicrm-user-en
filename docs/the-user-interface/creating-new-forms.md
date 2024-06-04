@@ -2,49 +2,49 @@
 
 CiviCRM ships with an extension that allows you to create your own forms.
 
-The extension is called Form Builder (also known as Afform) and can be enabled
+The extension is called FormBuilder (also known as Afform) and can be enabled
 on the extensions page if not already installed.
 
-![Enable Form Builder.png](../img/the-user-interface/form-builder/enable-form-builder.png)
+![Enable FormBuilder](../img/the-user-interface/form-builder/enable-formbuilder.png)
 
-Once enabled, a Form Builder link will appear in the menu under
+Once enabled, a FormBuilder link will appear in the menu under
 **Administer > Customize Data and Screens**.
 
-Form Builder is excellent for when only a few fields are needed, such as in the image below that depict embedded form on a main dashboard that quickly creates and assigns activities of a particular type (i.e. schedule a phone call). The user only needs to enter the contacts involved, but has the option to add a subject and details.
+FormBuilder is excellent for when only a few fields are needed, such as in the image below that depict embedded form on a main dashboard that quickly creates and assigns activities of a particular type (i.e. schedule a phone call). The user only needs to enter the contacts involved, but has the option to add a subject and details.
 
-![activity_dashlet.png](../img/the-user-interface/form-builder/activity-dashlet.png)
+![Activity dashlet](../img/the-user-interface/form-builder/activity-dashlet.png)
 
 ## Build a Form
 
-1. ### Create the form
-   Go to **Administer > Customize Data and Screens > Form Builder**
+### Create the form
 
-![new form.png](../img/the-user-interface/form-builder/new-form.png)
+Go to **Administer > Customize Data and Screens > FormBuilder**
+
+![New form](../img/the-user-interface/form-builder/new-form.png)
 
 !!! Note
-  Currently, only activity and contact related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
+    Currently, only activity and contact related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
 
-2. ### Configure the form settings
-  The form configuration screen can be broadly grouped into two parts:
-    1. a configuration pane (left) that contains:
-      * the title (required and visible on the form)
-      * the description (highly recommended for clarity)
-      * the permission required to access the form
-      * the url at which the form will be found (must start with `civicrm/`)
-      * a checkbox to add the form to the home dashboard
-      * a checkbox that allows placement to be configured using Contact Layout Editor
-  
-  ![view line](../img/the-user-interface/form-builder/view-form.png)
+### Configure the form settings
 
-    2. a layout pane (right) that contains:
-      * a display of what the form looks like 
-      * settings icons on the fields
-      * tabs to switch between the Form Layout and read-only auto-generated Markup
-      * a **Save** button
+The form configuration screen can be broadly grouped into two parts:
+
+1. a configuration pane (left) that contains:
+    * the title (required and visible on the form)
+    * the description (highly recommended for clarity)
+    * the permission required to access the form
+    * the url at which the form will be found (must start with `civicrm/`)
+    * a checkbox to add the form to the home dashboard
+    * a checkbox that allows placement to be configured using Contact Layout Editor
+2. a layout pane (right) that contains:
+    * a display of what the form looks like 
+    * settings icons on the fields
+    * tabs to switch between the Form Layout and read-only auto-generated Markup
+    * a **Save** button
 
   ![Configure the form](../img/the-user-interface/form-builder/configure-form.png)
 
-3. ### Build the form
+### Build the form
 On the left configuration pane, there are two tabs. The second tab displays the content, determined by which contact type or activtiy was chosen, that can be added to the form. Drag and drop the desired fields into the layout pane on the right, where they can be ordered and customized.
 
 ![Build the layout](../img/the-user-interface/form-builder/build-layout.png)
@@ -67,11 +67,11 @@ Click on the layout elements to:
 
 ![Field settings](../img/the-user-interface/form-builder/field-settings.png)
 
-The html elements also have options
+The html elements also have options:
 
 ![Container](../img/the-user-interface/form-builder/container.png)
 
-to customize the look and overlal layout of the form:
+To customize the look and overall layout of the form:
 
 ![Art](../img/the-user-interface/form-builder/art.png)
 
@@ -99,10 +99,11 @@ You can get the exact field name needed by adding the filter on the form setup.
 If the field is already filtered (e.g receive date before this week) then the URL filter will further narrow down the results rather than replace the existing filter.
 
 The following formats are acceptable for dates:
-   - `receive_date=2021-09-23`
-   - `receive_date=20210923`
-   - `receive_date=20210923234040` (i.e. time is 23:40:40)
-   - `receive_date=this.month` (See [the list](../searching/relative-date-formats.md))
+
+- `receive_date=2021-09-23`
+- `receive_date=20210923`
+- `receive_date=20210923234040` (i.e. time is 23:40:40)
+- `receive_date=this.month` (See [the list](../searching/relative-date-formats.md))
 
 ## Using URL parameters to set defaults in submission forms
 
