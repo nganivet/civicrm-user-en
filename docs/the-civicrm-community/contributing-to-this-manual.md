@@ -1,25 +1,24 @@
-# Contributing to this guide
+# Contributing to the CiviCRM User Guide
 
-The documentation on this page is a starting point for contributing to the CiviCRM user guide.  There is also more advanced documentation for contributing in the [developer guide](https://docs.civicrm.org/dev/en/latest/documentation/).
+The documentation on this page is a starting point for contributing to the CiviCRM user guide.
+There is a more advanced documentation for contributing in the [CiviCRM developer guide](https://docs.civicrm.org/dev/en/latest/documentation/).
 
 ## Style guide {:#style_guide}
 When proposing changes please follow the [Documentation style guide](https://docs.civicrm.org/dev/en/master/best-practices/documentation-style-guide/).  
 
-## Contributing a single change {:#single_changes}
+## Contributing single changes {:#single_changes}
 
-1. [Sign up for a github account](https://github.com/join) (if you don't already have one) and [login](https://github.com/login).
+1. [Sign up for an civicrm.org-account](https://civicrm.org/user/register) (if you don't already have one) and [login at lab.civicrm.org](https://lab.civicrm.org/users/sign_in).
 2. Find the page in the manual that you want to edit.  For example, [Menu, Dashboard and Dashlets](../the-user-interface/menu-dashboard-and-dashlets.md)
-3.  Click the pencil icon next to the page title.
-
-![Image of the pencil icon](../img/contributing_to_this_manual.png)
-
-4. You will be taken to an editing screen on GitHub.  Make your changes and then *Propose file change* including a descriptive comment.  
+3. Click the pencil icon next to the page title.  
+ ![Image of the pencil icon](../img/contributing_to_this_manual.png)
+4. You will be taken to an editing screen on GitHub.  Make your changes and then *Propose file change* including a descriptive comment.
 
 This will create a pull request (PR) for your changes.  Edit will be published as soon as they are reviewed by someone on our documentation team.
 
 ## Contributing multiple changes {:#multiple_changes}
 
-1. [Sign up for a github account](https://github.com/join) (if you don't already have one) and [login](https://github.com/login).
+1. [Sign up for an civicrm.org-account](https://civicrm.org/user/register) (if you don't already have one) and [login at lab.civicrm.org](https://lab.civicrm.org/users/sign_in).
 2. Create a *Fork* with the fork button on the top right of the page.  
 
 ![Fork icon from github.com](../img/fork.png)
