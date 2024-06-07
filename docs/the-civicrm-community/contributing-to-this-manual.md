@@ -12,9 +12,9 @@ When proposing changes please follow the [Documentation style guide](https://doc
 2. Find the page in the manual that you want to edit.  For example, [Menu, Dashboard and Dashlets](../the-user-interface/menu-dashboard-and-dashlets.md)
 3. Click the pencil icon next to the page title.  
  ![Image of the pencil icon](../img/contributing_to_this_manual.png)
-4. You will be taken to an editing screen on GitHub.  Make your changes and then *Propose file change* including a descriptive comment.
+4. You will be taken to a GitLab editing screen at lab.civicrm.org.  Make your changes, describe your changes in a descriptive commit message and *commit changes*.
 
-This will create a pull request (PR) for your changes.  Edit will be published as soon as they are reviewed by someone on our documentation team.
+This will create a merge request for your changes, which will be published as soon as they are reviewed by someone on our documentation team.
 
 ## Contributing multiple changes {:#multiple_changes}
 
@@ -28,12 +28,12 @@ This will create a pull request (PR) for your changes.  Edit will be published a
 4. Locate the Markdown file (`.md`) in your file system that you want to edit by matching it to the file that that you want to change. For example, if you want to edit ["What is CiviCRM?"](../introduction/what-is-civicrm.md) you would find `<your_file_system>/docs/getting-prepared/is-civicrm-for-you.md`. 
 5. Make one or more related changes and commit them in your git client.  
 4. Push your changes from your git client to your fork.
-5. In github.com click *New pull request* to create the new pull request (PR). 
+5. In [GitLab](https://lab.civicrm.org) click *merge request* to create the new merge request. 
 
 ![New PR in Github Interface](../img/new_pr.png)
 
-6. Click **Create pull request**. 
-7. Leave a descriptive message and then click **Create pull request**. 
+6. Click **merge request**. 
+7. Leave a descriptive message and then click **Create merge request**. 
 
 Your PR will be reviewed by someone on the documentation team and published once they are approved.  
 
