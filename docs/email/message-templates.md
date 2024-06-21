@@ -129,6 +129,10 @@ The content and layout of these messages are pre-configured and include program 
 
     Don't modify the program logic within these templates. Be sure to test the workflow and review the emails sent after making any changes. In most cases, you can restrict your changes to the the top row in the HTML layout. If you find that your changes have caused problems, errors or missing information, you can always revert to the system default for that workflow.
 
+!!! tip "Use tokens for logo and branding"
+
+    As of CiviCRM 5.76, you don't need to edit Message Templates to insert your organization logo or other branding. Instead, use the {site.message_header} [Site Token](../email/message-templates/#modifying-system-workflow-message-templates).
+
 After you have customized system workflow message templates, you can always revert to CiviCRM's version of the template by clicking the "Revert to Default" link which appears next to the template.
 
 ![Screenshot of the System Workflow Message Template list showing that some templates have been customized because they have "Revert to Default" links next to them](../img/TemplatesToUpdate.png)
