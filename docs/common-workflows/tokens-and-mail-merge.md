@@ -133,6 +133,35 @@ In CiviMail you can use a special link to allow contacts to view the email conte
 * WordPress (with Clean URLs): `http://example.org/civicrm/mailing/view?id={mailing.key}&{contact.checksum}&cid={contact.contact_id}`
 * WordPress (without Clean URLS): `http://example.org/?civiwp=CiviCRM&q=civicrm/mailing/view&id={mailing.key}&{contact.checksum}&cid={contact.contact_id}`
 
+## Site tokens {:#site}
+
+Starting in CiviCRM 5.76, Site Tokens allow site administrators to define pre-set
+snippets which can then be inserted into various content via CiviCRM's standard
+token-handling features. Site Tokens marked as "reserved" are also inserted
+automatically in specific places within CiviCRM features, such as Message Templates.
+
+For example, the `{site.message_header}` token is automatically inserted into the
+top of every Message Template. By default this token has an empty value, but site
+administrators may wish to edit its content to include an organization logo or
+other branding that should appear at the top of Message Templates. (This removes
+the need to edit Message Templates directly in order merely to add a logo.)
+
+In addition, you may create any numuber of additional Site Tokens for your own
+purposes.
+
+Like other tokens, Site Tokens are available in the **Insert Tokens** utility in
+various CiviCRM features, grouped in a section labeled "Site". For example, after
+you've defined a Site Token labeled "Lorem Ipsum", when creating an email, that
+token is available:
+
+![Screenshot of the New Email screen with the token list expanded to the "Site" tokens group.](../img/SiteTokens-5.76.png)
+
+Users with the "edit system workflow message templates" permission can manage
+Site Tokens by navigating to **Administer > Communications > Site Tokens**.
+
+See [Available Tokens](#available-tokens) below for details on specific Site
+Tokens provided and managed by CiviCRM.
+
 ## Custom tokens {:#custom}
 
 Developers can create custom tokens which can, for example, display the total amount of contributions from a contact. See the Developer Guide for more info about [custom tokens](https://docs.civicrm.org/dev/en/latest/framework/civimail/#tokens). 
@@ -395,6 +424,14 @@ This section documents the available action tokens, their purpose and the place(
 * Example:
 
     > As requested, you have been resubscribed to {resubscribe.group}.
+
+### `{site.message_header}`
+* Purpose: Displays the newly joined group name in a welcome messages.
+* Used in: Default Message Templates automatically; anywhere tokens are provided
+* Default value: (empty)
+* Example customized value:
+
+    > `<h4>CiviCRM<\h4><img src="https://drupal.example.org/sites/all/modules/civicrm/i/logo_lg.png">`
 
 ### `{subscribe.group}`
 * Purpose: Displays group name in subscription confirmation requests.
