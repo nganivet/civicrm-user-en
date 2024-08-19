@@ -131,7 +131,7 @@ The content and layout of these messages are pre-configured and include program 
 
 !!! tip "Use tokens for logo and branding"
 
-    As of CiviCRM 5.76, you don't need to edit Message Templates to insert your organization logo or other branding. Instead, use the {site.message_header} [Site Token](../email/message-templates/#modifying-system-workflow-message-templates).
+    As of CiviCRM 5.76, you don't need to edit Message Templates to insert your organization logo or other branding. Instead, use the {site.message_header} [Site Token](../../common-workflows/tokens-and-mail-merge/#site).
 
 After you have customized system workflow message templates, you can always revert to CiviCRM's version of the template by clicking the "Revert to Default" link which appears next to the template.
 
