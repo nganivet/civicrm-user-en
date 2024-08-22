@@ -183,7 +183,7 @@ Alternatively, you may customize the format of each token individually.  This re
     | "Complete Date and Time" (*default*) | `{domain.now|crmDate:"Datetime"}` | September 18th, 2022 11:58 PM |
     | "Complete Date" (*default*)          | `{domain.now|crmDate:"Full"}`     | September 19th, 2022 |
     | "Short Date"             | `{domain.now|crmDate:"shortdate"}`| 09/18/2022 |
-    | "Month and Year"         | `{domain.now|crmDate:"Partial"}`  | September 19th, 2022 |
+    | "Month and Year"         | `{domain.now|crmDate:"Partial"}`  | September, 2022 |
     | "Time Only"              | `{domain.now|crmDate:"Time"}`     | 1:34 PM |
     | "Year Only"              | `{domain.now|crmDate:"Year"}`     | 2022 |
     | "Financial Batch"        | `{domain.now|crmDate:"FinancialBatch"}`| 09/19/2022 |
