@@ -23,20 +23,21 @@ This is a toggle. The displayed text indicates the current state:
 - `Enforce permissions` Respects the existing permissions defined in CiviCRM. Access control can be set at various levels including roles in your content management system (CMS) and specific actions controlled via CiviCRM’s more detailed ACL controls. For more on this topic see [Permissions and Access Control](../../initial-set-up/permissions-and-access-control/).
 - `Bypass permissions` Anyone who can view this display will be able to see all results, regardless of their permission level. This can be very useful as you see below, but you should be very careful what you expose.
 
-![Enforce permissions](../../img/search-kit/permissions-01-enforce%20permissions.png)
+     ![Enforce permissions](../../img/search-kit/permissions-01-enforce%20permissions.png)
 
-![Bypass permissions](../../img/search-kit/permissions-02-bypass%20permissions.png)
+     ![Bypass permissions](../../img/search-kit/permissions-02-bypass%20permissions.png)
 
 ### FormBuilder
 
-<u>For both Search forms and Submission forms:</u>
-There is a permission on the form settings tab. It is the permission required to use the form. 
+For both Search forms and Submission forms:
 
-Multiple permissions can be joined using “and” to require all, or “or” to require only one of the listed permissions.
+- There is a permission on the form settings tab. It is the permission required to use the form. 
 
-The available permissions are a combination of CMS role permissions (e.g. WordPress : delete_pages) and CiviCRM permissions (e.g. CiviContribute: Access CiviContribute). Either or both can be used in this field. 
+- Multiple permissions can be joined using “and” to require all, or “or” to require only one of the listed permissions.
 
-There is one general permission: “Generic: Allow all users (including Anonymous)”. This permission allows the form to be used by everybody.
+- The available permissions are a combination of CMS role permissions (e.g. WordPress : delete_pages) and CiviCRM permissions (e.g. CiviContribute: Access CiviContribute). Either or both can be used in this field. 
+
+- There is one general permission: “Generic: Allow all users (including Anonymous)”. This permission allows the form to be used by everybody.
 
 ## Getting started
 
