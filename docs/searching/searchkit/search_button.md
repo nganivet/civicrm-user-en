@@ -1,13 +1,12 @@
 # Search Button 
 
-Put a short 1 - 2 sentence summary of function that will appear in-app on a popup (?) right after the Search For label.
+Click this button to preview and refresh your search results.
 
-Provide a screenshot showing where on the SearchKit page this clause is.
+[the button](../../img/search-kit/search-button-the-button.png)
+
 
 ## Description
 
-Explain the options and what they do to the search results, for example, list each option available in a dropdown and say what each will do, or if list is variable and too long, explain in more abstract terms.
+You must explicitly use the search button whenever you want to see results. The results display will be cleared each time you make a change to the settings. 
 
-## Option Details
 
-If the section being described has a long list of options that have a one sentence description in the UI then probably start by just listing all of those options in an unordered list.
