@@ -406,6 +406,9 @@ If not then you need:
 If CiviImport is enabled then the above still holds for matching contacts
 but you can specify which Dedupe rule to use. 
 
+!!! tip "See also"
+    [Importing contributions](../contributions/importing.md) in the Contributions chapter.
+
 If you want to **update existing contributions,** your CSV file must
 include at least the following fields:
 

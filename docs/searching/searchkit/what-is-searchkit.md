@@ -43,6 +43,8 @@ For both Search forms and Submission forms:
 
 You can access SearchKit under the menu **Search > SearchKit**.
 
+(On older versions of CiviCRM the SearchKit extension might not be enabled by default. You (or your site admin) may need to enable it. Navigate to **Administer > System Settings > Extensions**. Beside SearchKit, select the **Install** link then select the **Install** button.)
+
 ## Concepts and terminology
 
 Getting familiar with SearchKit requires some understanding of its components and concepts. 
@@ -145,6 +147,3 @@ SearchKit fully replaces the old, more limited, Search Builder.
 It is more powerful than Advanced Search, and covers some extra parts of CiviCRM. However, many users may continue to prefer to use Advanced Search and searches like **Search > Find Contacts** and **Events > Find Participants**. We are no longer adding new features to these but they will be part of CiviCRM for the forseeable future.
 
 The upper left Quick Search continues to be more convenient for quickly retrieving records based on part of an email or name or other single term. 
-
-
-On recent versions of CiviCRM SearchKit cannot be disabled. However, in the past SearchKit was not turned on when CiviCRM is installed. If it is not enabled on your site you can enable it on the Extensions screen. Navigate to **Administer > System Settings > Extensions**. Beside SearchKit, select the **Install** link then select the **Install** button.

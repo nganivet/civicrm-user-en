@@ -124,6 +124,8 @@ payment processors see
     auto-renew memberships can only be offered for memberships that have a
     duration (discussed below) of one year or less.
 
+    Note that because auto-renewal is reliant on receiving a confirmation message from a payment processor, free memberships will never auto-renew. You can achieve a similar functionality by instead setting your free membership Duration to  **Lifetime**, with a [scheduled reminder](../email/scheduled-reminders.md) to send emails to members in that category e.g. annually.
+
 -   **Duration**: In the **Duration** field you should enter the number of days, months or years that your membership lasts for each time someone signs up or
 renews.
 
@@ -238,7 +240,7 @@ By default the journey through membership statuses is as follows:
     time. They are still counted as a member.
 -   **Expired**: when the grace period expires, the member moves to this
     status and is no longer counted as a member.
--   **Cancelled**: when an administrator manually cancels a membership, 
+-   **Cancelled**: when an administrator manually cancels a membership,
     perhaps due to misbehaviour.
 -   **Deceased**: this status keeps a deceased contact's record in the
     system but removes the contact from all further communications. This
