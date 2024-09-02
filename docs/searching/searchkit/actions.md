@@ -1,13 +1,27 @@
 # Actions 
 
-Put a short 1 - 2 sentence summary of function that will appear in-app on a popup (?) right after the Search For label.
+After your search has been built, there are many actions you can take from your results. Options will change depending on the Entity selected. 
 
-Provide a screenshot showing where on the SearchKit page this clause is.
 
 ## Description
 
-Explain the options and what they do to the search results, for example, list each option available in a dropdown and say what each will do, or if list is variable and too long, explain in more abstract terms.
+For example, you will have different “Action” options if you are searching for Contacts vs Contributions. 
 
-## Option Details
+![Search contributions](../../img/search-kit/actions-01-search-conttibutions.png)
 
-If the section being described has a long list of options that have a one sentence description in the UI then probably start by just listing all of those options in an unordered list.
+
+You must select one or more results of your search in order for more options under “Action” to be selectable. Otherwise, only “Download Spreadsheet” will display.
+
+![Download spreadsheet](../../img/search-kit/actions-02-download-spreadsheet.png)
+
+
+You can select individual results or click the dark gray box to select all results. Alternatively, click the dropdown arrow on the upper-left side of the search results listing to select all results, all results on the page, or no results, as shown in the following images: 
+
+![Select results 01](../../img/search-kit/actions-03-select-results-1.png)
+
+![Select results 02](../../img/search-kit/actions-04-select-results-2.png)
+
+### Action Option Details
+
+Refer to [Search Result Actions](../../the-user-interface/search-results-actions/) for a description of the primary actions available based on the entity selected.
+

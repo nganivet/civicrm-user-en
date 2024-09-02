@@ -2,7 +2,7 @@
 
 A short title required when saving your search.
 
-![Search Title](../../img/Searchkit_Search_Title.png)
+![Search Title](../../img/search-kit/title-short-title.png)
 
 ## Description
 
