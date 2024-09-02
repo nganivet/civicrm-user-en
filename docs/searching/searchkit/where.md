@@ -5,11 +5,12 @@
 ![Elements locations](../../img/search-kit/where-elements-locations.png)
 
 ## Description
+
 There are four main components: 
-1) the element you want to compare, 
-2) the “operator,”
-3) the value (or field) to compare against, and 
-4) whether to compare with a value or a field. 
+1. the element you want to compare, 
+1. the “operator,”
+1. the value (or field) to compare against, and 
+1. whether to compare with a value or a field. 
 
 In general, the operators are the same as the similarly-named arithmetic or SQL operators. 
 
@@ -23,14 +24,9 @@ Here are a few tips:
 
 Here is an example which only includes contacts whose email address contains ‘.gov’:
 
-![Example email address .gov](../../img/search-kit/where-email-address-dot-gov)
+![Example email address .gov](../../img/search-kit/where-email-address-dot-gov.png)
 
 
 And here is an example which includes contacts whose primary address is not the same as their billing address: 
 
-![Example different email addresses](../../img/search-kit/where-email-addresses-differ)
-
-
-## Option Details
-To be provided, under construction.  
-
+![Example different email addresses](../../img/search-kit/where-email-addresses-differ.png)
