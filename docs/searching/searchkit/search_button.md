@@ -2,7 +2,7 @@
 
 Click this button to preview and refresh your search results.
 
-[the button](../../img/search-kit/search-button-the-button.png)
+![the button](../../img/search-kit/search-button-the-button.png)
 
 
 ## Description
