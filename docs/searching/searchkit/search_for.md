@@ -1,13 +1,29 @@
 # Search For 
 
-Put a short 1 - 2 sentence summary of function that will appear in-app on a popup (?) right after the Search For label.
+Specify the primary entity (contact, activity, contribution, etc) that you’d like to include in this searchkit query.
 
-![Search For field on the SearchKit page](../../img/SearchKit_Search_For.png)
+![Search For - specify primary entity](../../img/search-kit/search-for-01-specify-entity.png)
 
 ## Description
 
-Explain the options and what they do to the search results, for example, list each option available in a dropdown and say what each will do, or if list is variable and too long, explain in more abstract terms.
+The primary entities available through the Search For command are:
+* **Activity** - Past of future actions concerning one or more contacts.  
+* **Contacts** - Individuals, organizations, households, etc.  
+* **Contributions** - Financial records consisting of transactions, line-items, etc.  
+* **Events** - Scheduled in-person or online events which contacts can register for and attend. 
+* **Grants** - Funds applied for and given out by this organization.  
+* **Individuals** - Contacts of type Individual.  
+* **Memberships** - Records of contacts belonging to an organization’s membership program.  
+* **Organizations** - Contacts of type Organization.  
+* **Participants** - Records of contacts’ attendance and roles in events.  
+* **Pledges** - Promises to contribute [to an organization] at a future time, either in full, or at regular intervals until a total goal is reached.   
+* **More** - Other, less-commonly search entities:
+    * A long list of less-commonly searched entities.
+    * See the list for explanations of the entities, similar to the above.
 
-## Option Details
+Once a Search For entity is selected, optional modifier entities are available to be selected, per top-level entity.  Each has an appropriate description that assists with construction of the full search capability.  
 
-If the section being described has a long list of options that have a one sentence description in the UI then probably start by just listing all of those options in an unordered list.
+In addition, the results of the searched for entity can be (optionally) grouped, again, with options that depend on the top level entity selected.  Each has an appropriate description that assists with construction of the full search capability. 
+
+
+
