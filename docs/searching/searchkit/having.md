@@ -37,3 +37,9 @@ By reversing it to show results that do not match the pattern we can find record
 ![having-select-example-not-match](../../img/search-kit/having-05-results-do-not-match.png)
 
 
+While ‘glob-matching’ (using % or *) can get you a long way, regular expressions are more flexible and powerful and are one of the most powerful tools available for filtering results of any kind. There are many good tutorials online.
+
+Although most often you will filter against a value you provide, you can also compare one field to another field. This example will display rows where the display name and the email address are the same.
+
+![having-06-display-rows-matching](../../img/search-kit/having-06-display-rows-matching.png)
+
