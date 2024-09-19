@@ -1,0 +1,10 @@
+stages:
+  - test
+
+syntaxcheck:
+  stage: test
+  image: python:3.12-alpine
+  before_script:
+    - pip install mkdocs mkdocs-material
+  script:
+    - mkdocs build -s
