@@ -23,4 +23,4 @@ You can select individual results or click the dark gray box to select all resul
 
 ### Action Option Details
 
-Refer to [Search Result Actions](../../the-user-interface/search-result-actions.md) for a description of the primary actions available based on the entity selected.
+Refer to [Search Result Actions](../../the-user-interface/search-results-actions.md) for a description of the primary actions available based on the entity selected.
