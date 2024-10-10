@@ -12,7 +12,7 @@ The following “Action” options will appear for Contact entity searches.
 
 ![Select Results](../img/the-user-interface/search-result-actions/search-result-actions-01-select-results.png)
 
-* **Add activity** - Allows you to add an [Activity](./organising-your-data/activities.md) to the selected contact records
+* **Add activity** - Allows you to add an [Activity](../organising-your-data/activities.md) to the selected contact records
 * **Communication preferences - alter** - Modify preferences, adding or removing options. For example, if “No bulk emails (User Opt Out)” is selected, the contact will be automatically excluded from future email communications out of CiviCRM. [Learn more about Communication Preferences](../organising-your-data/contacts/#communication-preferences-and-privacy-options.md).
 
 ![Communication Preferences](../img/the-user-interface/search-result-actions/search-result-actions-02-communication-preferences.png)

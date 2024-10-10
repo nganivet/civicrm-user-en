@@ -89,6 +89,8 @@ controlled only by authorised CiviCRM users. Select "Public Pages" if
 you want to allow contacts to join and remove themselves from this group
 via Registration and Account Profile forms.
 
+### Parent/child groups
+
 Some organisations find it useful to create a hierarchy of groups. In
 CiviCRM, this is done by creating one or more parent groups and then
 assigning other groups to them. When a user sends a mailing to a parent
