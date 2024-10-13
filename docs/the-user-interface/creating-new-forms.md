@@ -23,7 +23,7 @@ Go to **Administer > Customize Data and Screens > FormBuilder**
 ![New form](../img/the-user-interface/form-builder/new-form.png)
 
 !!! Note
-    Currently, only activity and contact related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
+    Currently, activity and contact and some other entity-related forms are offered, however, it is anticipated that other entities will be added soon (they can be added programatically).
 
 ### Configure the form settings
 
