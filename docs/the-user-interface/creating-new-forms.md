@@ -114,3 +114,26 @@ The following formats are acceptable for dates:
 The method described for setting values for filters in a search form can also be used to set values for other fields in form that will be submitted. So if a form for a hair styling salon had fields for email, first name, last name, hair color and hair length, adding `#?haircolor=brown&hairlength=short` to the URL of the form will cause the haircolor field to be defaulted to brown and the hairlength field to be defaulted to short when the form is rendered. The user could modify these values before submission. 
 
 This method also works if the default is being specified in the URL for a field not shown to the user. The field must be added to the form for it to be processed, but its type can be set to "hidden". One use case for this is to allow a single input form to be reused in different contexts. For example, a signup form could be used at different events, with the URL key-value pair indicating which in person event the signup is from. Different QR codes incorporating different key-value pairs like `#?event=May1Rally` could be used at each event.
+
+## Setting up forms to work with 'secret links' (similar to the use of checksums for other CiviCRM forms)
+
+CiviCRM has long offered a solution for sending out emails from CiviCRM which contain the Contact ID and a unique checksum so that users can arrive at forms as if logged in, and hence with the ability to see pre-filled data on that form (read more about Checksum Tokens [here](/common-workflows/tokens-and-mail-merge/#checksum)).
+
+For achieving the same with Form Builder there are a number of Form and Individual settings that need to be used for this to work. These recommendations for options to configure on a form for page-level auth on 5.79 were originally published [here](https://lab.civicrm.org/dev/core/-/issues/4462#note_172996):
+
+On the form tab
+- **Form Settings: Permission**:  Use exactly one of these generic permissions 
+    - "Generic: Allow any authenticated contact" (_if you allow email-link and/or logged-in users_)
+    - "Generic: Anyone with secret link" (_if the email-link is the only way to get in_)
+    - "Generic: Allow all users (including anonymous)" (_if you allow anon and/or logged-in and/or email-links_)
+    - (_**Do not** require any other permissions_.)
+- **Form Settings: Placement: Page Route**: Yes, fill in a value (civicrm/my-path)
+- **Form Settings: Placement: Accessible on front-end**: Enable
+- **Form Settings: Placement: Expose To**: Message Tokens
+
+and for the Individual tab on the form
+
+- **Individual 1: Security**: Form-Based
+- **Individual 1: Autofill**: Current User
+- **Individual 1: Allowed Actions**: Must enable "Update". In some cases, "Create" may also makes sense.
+- **Individual 1: Accept ID from URL**: Disable (not strictly forbidden/tested -- but just doesn't make sense with any "Form-based" security. It's a feature for RBAC use-cases.)
