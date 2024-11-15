@@ -81,7 +81,7 @@ Feel like helping translating CiviCRM to a new language or improving the
 current translation? Here's how to do it (provided you have a bit of a
 technical background):
 
-1.  Go to transifex.net and create an account.
+1.  Go to [Transifex](https://www.transifex.com/) and create an account.
 2.  Look for your language [here](https://www.transifex.com/civicrm/teams/)
     and either join a team, or request the creation of a new one if
     needed.
