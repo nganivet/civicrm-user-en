@@ -78,7 +78,7 @@ information.
     Checksum URLs will not be tracked within CiviMail URL tracking as they are personalised to the recipient.
 
 !!! note
-    For tokens to use with Form Builder, see [here](the-user-interface/creating-new-forms/#setting-up-forms-to-work-with-secret-links-similar-to-the-use-of-checksums-for-other-civicrm-forms).
+    For tokens to use with Form Builder, see [here](../the-user-interface/creating-new-forms/#setting-up-forms-to-work-with-secret-links-similar-to-the-use-of-checksums-for-other-civicrm-forms).
     
 Create a link in the CiviMail message that includes the checksum token `{contact.checksum}`. When people click on the special link, CiviCRM looks them up in the database and prefills any information on the contribution form or profile with any data that exists in their record.
 
