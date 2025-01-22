@@ -1,14 +1,14 @@
 # Installation and basic set-up
 
-Before reading further, please be aware that much of the information contained here is intended for technicians and may be difficult to understand if you have little or no experience in setting up web applications. If you don't understand this topic, you may wish to either seek help, or point your organisation's technical staff to this material.
+This information is for technicians and may be difficult to understand if you have little or no experience setting up web applications. In that case, you may wish to seek help or point your organisation's technical staff to this material.
 
 ## Prerequisites
 
-CiviCRM must be installed on a computer that has been configured with a web server (such as Apache or nginx), PHP and MySQL. Some people prefer to try out CiviCRM on their own local computer before installing it on a dedicated web-server. If you are doing this and don't have the prerequisites just mentioned, you can download packages from the Internet such as WAMP, XAMPP, MAMPP and LAMP, which will quickly install an Apache web server, PHP and MySQL. (The first two packages are for Windows and the second two are for the Macintosh and Linux respectively).
+CiviCRM must be installed on a computer with a web server (such as Apache or nginx), PHP and MySQL. Some prefer to try CiviCRM on their local computer before installing it on a dedicated web server. If you don't have the aforementioned prerequisites, you can download packages from the Internet such as WAMP, XAMPP, MAMPP and LAMP. (The first two packages are for Windows and the second two are for the Macintosh and Linux, respectively).
 
-It is important to consider where you host your CiviCRM instance. You may want to discuss this with your System Administrator and review the [Hosting information](https://docs.civicrm.org/sysadmin/en/latest/planning/hosting/) in the System Admin guide.
+Consider where you host your CiviCRM instance. Discuss hosting with your System Administrator and review the [Hosting information](https://docs.civicrm.org/sysadmin/en/latest/planning/hosting/) in the System Admin guide.
 
-Before you can begin installation, you need to decide which CMS (Content Management System; used for building and managing websites) you wish to integrate with, choosing between the open-source options: Drupal, WordPress or Joomla!.
+Before installation, decide which CMS (Content Management System: used for building and managing websites) you wish to integrate with, choosing between these open-source options: Drupal, WordPress or Joomla!, or if you wish to use Standalone CiviCRM.
 
 You can find full instructions on installing CiviCRM in the [System Administrator Guide](https://docs.civicrm.org/sysadmin/en/latest/requirements/).
 
