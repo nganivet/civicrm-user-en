@@ -121,7 +121,8 @@ CiviCRM has long offered a solution for sending out emails from CiviCRM which co
 
 For achieving the same with Form Builder there are a number of Form and Individual settings that need to be used for this to work. These recommendations for options to configure on a form for page-level auth on 5.79 were originally published [here](https://lab.civicrm.org/dev/core/-/issues/4462#note_172996):
 
-On the form tab
+On the form tab:
+
 - **Form Settings: Permission**:  Use exactly one of these generic permissions 
     - "Generic: Allow any authenticated contact" (_if you allow email-link and/or logged-in users_)
     - "Generic: Anyone with secret link" (_if the email-link is the only way to get in_)
@@ -131,7 +132,7 @@ On the form tab
 - **Form Settings: Placement: Accessible on front-end**: Enable
 - **Form Settings: Placement: Expose To**: Message Tokens
 
-and for the Individual tab on the form
+and for the Individual tab on the form:
 
 - **Individual 1: Security**: Form-Based
 - **Individual 1: Autofill**: Current User
