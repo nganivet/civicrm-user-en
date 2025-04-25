@@ -28,3 +28,7 @@ After enabling the mapping provider, you should configure the [job.geocode](sche
 
 !!! note "Usage Limits"
     Some providers have usage limits on their Mapping and Geocoding APIs. If you go over the limits you may receive a overlimit error when trying to save an address.
+
+# Alternative Geocoding providers
+
+If you need to use an alternative Gecoding Provider, you may wish to evaluate the following extension which includes many improvements: https://civicrm.org/extensions/geocoder 
