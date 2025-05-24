@@ -5,46 +5,60 @@ and the navigation menu available for people working in CiviCRM.
 
 ## The navigation menu
 
-The navigation menu is a small bar at the top of every "back office"
-page of CiviCRM.
+![image](../img/the-user-interface/menu-dashboard-and-dashlets/6.x_Menubar.png)
 
-![image](../img/the-user-interface/menu-dashboard-and-dashlets/4.5_Menubar.png)
+The navigation menu is a small bar at the top of every "back office" page of CiviCRM. It is organized into a series of navigation areas, each representing a major area of functionality in CiviCRM in addition to search and adminstration areas. The menu items include:
 
-It provides access to nearly every function of CiviCRM and is broadly
-organised into headings by individual CiviComponents (such as
-Contributions, Events and Mailings), with a few exceptions for Search
-and Administer, both of which cover all of the enabled CiviComponents.
+**Quick Search** - Easily lookup a name, email or other custom fields
 
-![NavMenu_SearchPulldown](../img/the-user-interface/menu-dashboard-and-dashlets/CiviCRM_update-CiviCore-NavMenu_SearchPulldown-en.png "NavMenu_SearchPulldown")
+**Menu Search and Logout** - Search the entire CiviCRM menu and logout
 
+**Search** - Search your CRM data
+
+**Contacts** – Find, add, and manage contacts
+
+**Contributions** – Search contributions and manage contribution pages
+
+**Events** – Create and manage event registrations
+
+**Mailings** – Send bulk emails and view mailing history
+
+**Reports** – Generate and access reports
+
+**Administer** – Configure system settings and custom data
+
+### Quickly finding menu items
+
+![image](../img/the-user-interface/menu-dashboard-and-dashlets/search-menus-utility.gif)
+
+To help you find your way around quickly—the searchable navigation menu is accessible by hovering over the CiviCRM icon in the top navigation next to the quick search bar.
+
+When you hover your mouse over the CiviCRM logo in the top bar, a small panel appears with a search field and a list of available menu items.
+
+You can:
+
+1. Click into the search field
+2. Type part of a menu item name—for example, start typing “display preferences” or “groups”.
+3. The list filters down to show only matching menu items.
+4. Click the item you want to jump directly to that page.
+5. Now you don't need to remember the menu structure, just search it!
+
+
+### Modifying the menu
 You can modify the navigation menu by going to: **Administer** >
-**Customize** > **Navigation Menu** and then adding or rearranging menu
+**Customize** > **Navigation Menu** and then adding, disabling or rearranging menu
 items on the screen.
  
-You can also add icons to the navigation menu items. By editing the 
-navigation menu item you will see a text input called (Icon):
-
-![NavMenu_EditItem_IconField](../img/the-user-interface/menu-dashboard-and-dashlets/47NavMenu_EditItem_IconField-en.png)
-
-You can click on the icon field and the icon-picker will appear allowing you to 
-choose a desired icon : 
-
-![NavMenu_EditItem_IconField](../img/the-user-interface/menu-dashboard-and-dashlets/47NavMenu_EditItem_IconField-en2.png)
-
-After refreshing the page, the icon will appear next to the navigation menu item:
-
-![NavMenu_SearchMenuIcon](../img/the-user-interface/menu-dashboard-and-dashlets/47SearchMenuIcon-en.png)
-
 !!! Note
     Remember that changes you make to the navigation
     menu will be seen by everyone who has the appropriate permissions to see
     the menu, for better or for worse, so be careful when modifying the
     navigation menu.
 
-To the left of the navigation menu is the Quick search field. See the
+To the far-left of the navigation menu is the [Quick Search] (https://docs.civicrm.org/user/en/latest/the-user-interface/searching/#quick-search) field. See the
 *Searching* chapter for more details. 
 
-## The home dashboard & dashlets {:#dashlets}
+## The home dashboard & dashlets
 
 When you first log into CiviCRM, the first page that you will see is the
 dashboard (CiviCRM Home). The dashboard allows you to see important
@@ -55,8 +69,7 @@ administrator can create additional dashlets that are specific to your
 organization's needs. Some examples of dashlets that come with CiviCRM
 include:
 
--   Donor Report: a bar graph of the amount of total contributions per
-    month for the last five months.
+-   Donor Report: a bar graph of the amount of total contributions.
 -   Activities: a list of recent activities that have been recorded by
     CiviCRM (this could include emails sent to constituents, donations
     that have been made, or meetings that have been scheduled in
@@ -66,14 +79,14 @@ include:
     of Members of each type, total amounts of payments made and the
     number of contributions made, among other things.
 
-![Dashboard_homescreen](../img/the-user-interface/menu-dashboard-and-dashlets/CiviCRM_update-CiviCore-Dashboard_homescreen-en.png "Dashboard_homescreen")
+![Dashboard_homescreen](../img/the-user-interface/menu-dashboard-and-dashlets/6.x-civicrm-dashboard-home.png "Dashboard_homescreen")
 
 
 You can add these dashlets to your CiviCRM dashboard by clicking the
 **Configure Your Dashboard** button. You will see a list of dashlets that
 can be dragged into the right or left column of your dashboard.
 
-![Dasboard_editscreen](../img/the-user-interface/menu-dashboard-and-dashlets/CiviCRM_update-CiviCore-Dasboard_editscreen-en.png "Dasboard_editscreen")
+![Dasboard_editscreen](../img/the-user-interface/menu-dashboard-and-dashlets/6.x-civicrm-dashboard-home-edit-dashlets.png "Dasboard_editscreen")
 
 Click **Done** to save the dashlets to your dashboard. From now on, you will
 see updates to the status of your dashlets every time you log in (if
@@ -87,8 +100,7 @@ For example for the Contribution Summary report go to **Reports** >
 is not available, first select the box that says **Available for Dashboard?**.
 To save click on **Actions** > **Save**.
 
-
-Almost any CiviCRM report can be made available as a dashlet.
+Any CiviReport can be made available as a dashlet.
 
 To create a dashlet: 
 
@@ -116,3 +128,10 @@ Now add the dashlet to your dashboard:
 
 (Refer to the section on [Reporting](../reporting/what-is-civireport.md) for more details on working with
 reports.)
+
+!!! Note 
+	You can now use Search Kit with FormBuilder to add dashlets. Please refer to [Form Builder](https://docs.civicrm.org/user/en/latest/the-user-interface/creating-new-forms/) for details.
+
+
+
+

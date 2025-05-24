@@ -359,30 +359,22 @@ according to these standards.
 
 ## Import Activities
 
-When preparing your data import it is helpful to know what fields are
-required for Import. You'll want to be sure that these fields are
-included in your CSV import file. Below is a list of the required
-fields. The Target Contact ID field is used to cross reference and attach the
-activity to the contact so it must match the contact ID of the contact
-in the system exactly.
+If you want to **insert new activities**, your CSV file must include at least the following fields:
 
 -   Activity Date
--   Activity Type IDs
--   Activity Type Label
+-   Activity Type ID
 -   Target Contact ID (Match to Contact)
--  Subject
+-   Subject
 
-The import tool for Activities is similar to that of contacts, but there
-are some pre-requisites which must be met before running the import.
-Firstly, Activities cannot be imported unless the contacts and Activity
-Types already exist in the database. If you need to import Activities
-for contacts that are not yet available, run a contact import first,
-preferably including a unique external identifier (most often an ID
-assigned by the database or application you are importing records from).
+If you want to **update existing activities**, your CSV file must include at least the following fields:
 
-Remember, CSV files must be less than 2MB in size. If the file size
-exceeds this, create multiple CSV files and distribute the data between
-them.
+-   Activity ID
+-	Activity Date
+-   Activity Type ID
+-   Target Contact ID (Match to Contact)
+-   Subject
+
+The Target Contact ID field is used to attach the activity to the contact the activity is done on. Make sure you've already imported the contacts before running the activity import. These are seperate import jobs.
 
 ## Import Contributions
 
