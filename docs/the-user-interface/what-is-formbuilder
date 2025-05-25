@@ -1,0 +1,127 @@
+# What is Form Builder?
+
+## About
+
+FormBuilder enables you to create simple and complex forms in CiviCRM. Primary uses are to create Submission Forms to gather user input, Search Forms to customize SearchKit displays with filters, etc., Field Blocks that provide convenient blocks of fields for a single entity for inclusion on other forms, and System Forms for use by core developers.
+
+## Explanation
+
+An example of a Submission Form might be a summer camp form that collects data for a camper and their parents. It could link the contacts via a parent-child relationship. If desired, the type of link could also be manually specified by the person filling out the form, for example, an adoptive child or foster child. A Search Form might allow a user to filter contributions by Financial Type. The Contact Email(s) block is a good illustration of a block containing the fields for an entity that might occur one or more times in another form.
+
+FormBuilder forms can include fields for the principal CiviCRM entities, general form elements not related to CiviCRM database entities, other FormBuilder forms as well as SearchKit displays. 
+
+FormBuilder forms can appear as full pages, as elements of a page like the contact summary screen, and other placements including WordPress shortcodes and blocks in WordPress, Drupal, Backdrop, and CiviCRM.
+
+There are forms in CiviCRM that are not created with FormBuilder, such as Profile Forms, Contribution Forms, and Participant Registration Forms. These older implementations of forms are gradually being superseded by and reimplemented as FormBuilder forms. When different sorts of forms need to be distinguished in communications sometimes this is done by comparing FormBuilder forms to Profile or other forms. (Occasionally one also sees FormBuilder forms referred to by their early developer name of Afform forms.) Starting in 2024, if not otherwise specified a form in CiviCRM should be understood as a FormBuilder form.
+
+## FormBuilder Getting Started
+
+FormBuilder can be started directly by navigating to **Administer** > **Customize Data and Screens** > **FormBuilder**. Clicking on **New Submission Form** (or clicking on the arrow to its right and selecting one of the entities) brings up a **FormBuilder Submission Form** authoring interface. Other types of forms can be started by clicking on **Search Forms** tab > **New Search Form**, and a search display, or by clicking on the **Field Groups** tab > **New Field Group** > **an entity**.
+
+A Search Form can also be started from SearchKit in a couple of ways. 
+
+1. By navigating to **Search** > **SearchKit**, then in the **Custom Searches** or **Packaged Search** tabs in the **Forms** column for a row, and in that row, choosing one of the drop down options for creating a form for a search results table or a display:
+![Saved Searches](../img/the-user-interface/form-builder/wifb-saved-searches-01.png)
+1. Alternatively, when editing a search that has been saved previously, click on the Forms button in the upper right to get the same options:
+![Stored Searches](../img/the-user-interface/form-builder/wifb-stored-searches-02.png)
+
+
+## FormBuilder Author Interface
+
+The authoring interface when creating or editing a form has similar elements on a left pane and a right pane. The following diagram illustrates the interface as of early 2024, with some rearrangement expected soon. The important takeaway is that the **Palette** on the left side of the screen provides a place to define and get entities and their fields which you can drag over to the **Canvas** on the right side of the interface.
+
+![FormBuilder Create](../img/the-user-interface/form-builder/wifb-fb-create-03.png)
+
+Let’s say we want to create a summer camp form for a parent including their contact information, and one child with their name and age. One way to create this form is to configure as follows:
+- The form settings
+- The parent contact
+- The child contact
+- The relationship between the parent and child
+
+In the **Form Settings**, enter a **Title**, change the permissions to **Generic: Allow all users (including anonymous)**, provide a **Page Route**, and make it accessible on the front end of the site.  
+
+![Summer Camp Form](../img/the-user-interface/form-builder/wifb-summercampform-01.png)
+
+We want to set the permissions so that we can test the page like it will be used. CiviCRM Permissions are a complex topic dealt with elsewhere in this User Guide. The permission shown above indicates that a user is allowed to use the form if they are not logged in (ie an anonymous user). Every entity on the form has its own permissions that by default are specific to it. Let’s change the **Permissions** for the **Individual 1** contact so that it matches that for the form. Click on the **Individual 1** tab, and change **Security** from **User-Based** to **Form-Based**.
+
+Let’s take a look at the form so far. Click on **Save** in the top right corner, then on the **View Page** button that appears to the left of the **Save** button. After a few moments the form will appear:
+
+![Change Permissions](../img/the-user-interface/form-builder/wifb-summercampform-02.png)
+
+**Individual 1** is not very user friendly as the title for the contact. Going back to edit, we can double click on the field title to rename it to **Parent Information**:
+
+![Rename Field](../img/the-user-interface/form-builder/wifb-change-fieldname-03.png)
+
+Second, looking back at the form image there are **Add** and **Copy** buttons at the bottom of the *address*, *email*, and *phone* blocks. That is because by default FormBuilder creates forms configured to allow multiple addresses, emails and phone numbers to be added for a single contact. Let’s turn that off by clicking on the relevant buttons on the top right of these blocks on the canvas to toggle from **Multiple** to **Single**:
+
+![Multiple to Single](../img/the-user-interface/form-builder/wifb-change-to-single-04.png)
+
+Third, let’s get rid of the **Is Primary?** fields by clicking on the **Gear** icon at the top right corner of the window.  
+
+For the Parent, start by clicking on the **Parent** tab, then dragging the **Contact Address(es)** block onto the canvas so that it is within the **Individual** contact but not inside the **Name** block or the extra block around the **Name** block:
+
+![Not Primary](../img/the-user-interface/form-builder/wifb-summercamp-registration-05.png)
+
+Putting the address block from the Palette inside the canvas container for **Individual 1** tells **FormBuilder** that the address is associated with that contact. Continue to configure the form by dragging the **Contact Email(s)** block and **Contact Phone(s)** blocks into the **Individual 1** container on the canvas in an order of your choosing.
+
+The reason we don’t drop one of these preconfigured blocks into another one on the canvas is because that would tell **FormBuilder** to update the outside block by including the other block. Saving an **Address block** into the **Name** block, for example, would end up causing **Address** fields to appear everywhere the **Name** block appears, which would be a problem. If you attempt to do this, a warning dialog will appear to confirm that is your intention.
+
+Let’s take a look at what we have so far. Save the form by clicking in the top right corner, then click on the **View Page** link to see the form.
+
+We’re about to add a second **Individual** contact to the form. When we come back to edit this later we might end up forgetting whether **Individual 1** is the parent contact or the child contact. It’s a good habit to rename entities to something more specific than **Individual 1** and **Individual 2**. We do that by double clicking on the entity title and giving it a descriptive name like **Parent**:
+
+![Field Renaming](../img/the-user-interface/form-builder/wifb-field-naming-example-06.png)
+
+Similarly, although it is not required, when using more than one instance of an entity, it is good practice to create an appropriate name for each instance.  
+
+The contact would involve clicking on the **Add Entity** button and adding first another **Individual** entity then a **Relationship** entity.  
+
+## Submission Forms
+
+FormBuilder’s **Submission Forms** can accept data for different data entity types (*contacts*, *activities*, *cases*, *events*, and the like,) and create or link multiple entities to each other when submitted by a form. 
+
+For example:
+- In a summer camp submission form that collects data for a camper and their parents, you can link the contacts via a parent-child relationship. If desired, the links can be manually specified by the person filling out the form, for example, adoptive child or foster child.
+- In a submission form that creates a contact and an activity, the contact can be assigned as a staff person responsible for completing the activity or as the target person with whom your organization interacted.
+
+## Search Forms
+
+**SearchKit** displays don’t have the ability to accept user input. **FormBuilder** allows you to easily create forms that embed search displays and linked fields that filter and otherwise manipulate the search display.
+
+### Detail
+
+The left hand and right hand sides of the **FormBuilder** interface are similar for both **Submission Forms** and **Search Forms**. 
+
+Generally, the left hand side is used for configuring all the settings associated with the form, and the right hand side is used for laying out the form.
+
+LEFT HAND SIDE
+
+- Form Settings Tab
+    - Title
+    - Description
+    - Permission
+    - Placement
+        - Page Route
+        - Accessible of Front End of Website
+        - Add to Navigation Menu
+        - Expose to
+        
+    - Submissions
+        - Open / Closed
+        - Log Submissions
+        - Maximum Submissions
+        - Verify Submission before processing
+         -Post Submit Page
+
+- Entities Tabs
+    - Values
+	
+    - Add
+        - Elements
+        - Blocks
+        - Fields
+
+RIGHT HAND SIDE
+  - Form Layout
+
+  - Markup
