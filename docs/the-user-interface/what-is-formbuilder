@@ -94,9 +94,9 @@ The left hand and right hand sides of the **FormBuilder** interface are similar 
 
 Generally, the left hand side is used for configuring all the settings associated with the form, and the right hand side is used for laying out the form.
 
-LEFT HAND SIDE
+    LEFT HAND SIDE
 
-- Form Settings Tab
+    - Form Settings Tab
     - Title
     - Description
     - Permission
@@ -113,7 +113,7 @@ LEFT HAND SIDE
         - Verify Submission before processing
          -Post Submit Page
 
-- Entities Tabs
+    - Entities Tabs
     - Values
 	
     - Add
@@ -121,7 +121,7 @@ LEFT HAND SIDE
         - Blocks
         - Fields
 
-RIGHT HAND SIDE
-  - Form Layout
+    RIGHT HAND SIDE
+      - Form Layout
 
-  - Markup
+      - Markup
