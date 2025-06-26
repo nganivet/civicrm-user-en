@@ -256,11 +256,22 @@ You can easily embed your Contribution Page in a Post or Page on your WordPress 
 
 1.  Login to the administration dashboard of your WordPress site.
 2.  Click on **Pages** or **Posts > Add New**
+
+What you do next depends on how your WordPress site is configured.
+
+If you are using and older version of WordPress or the Classic Editor:
+
 3.  Click on the CiviCRM icon next to Upload / Insert
 4.  Select Contribution Page as your Frontend Element
 5.  Select the desired Contribution Page
 6.  Save the Page or Post, and your Contribution Page will automatically
     be embedded within your site's theme on that Page.
+
+If you are using a more modern WordPress versions using the Block Editor you can do this with a shortcode and a Shortcode Block.
+
+See the documentation about [Using shortcodes to publish CiviCRM content in WordPress](https://docs.civicrm.org/sysadmin/en/latest/integration/wordpress/#using-shortcodes-to-publish-civicrm-content-in-wordpress)
+
+
 
 ### "Pretty" URLs
 
