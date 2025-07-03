@@ -169,8 +169,9 @@ customised on a contact per contact basis.
 #### Demographics and deceased / closed contacts
 
 For Individuals, you can record birth date, gender, if they are deceased
-and when they died. You can record that Organizations or Households are 
-closed by clicking to edit the block that contains Nickname and Legal Name.
+and when they died.
+
+Similarly, for Organizations or Households that do not exist anymore, you can record that they are "closed" by clicking to edit the block that contains Nickname and Legal Name.
 
 ### Relationships tab
 
