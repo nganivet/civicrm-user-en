@@ -1,7 +1,7 @@
 # URL Filter Support In Searches
 
 In some cases it is possible to bookmark search URLs with parameters in them in order to quickly re-access searches. This page refers to advanced search and component searches (e.g 'Find Contributions').
-Discussion about url filtering in search kit is on the [search kit page.](../searching/searchkit/what-is-searchkit.md)
+Discussion about url filtering in search kit is on the [FormBuilder page.](../creating-new-forms/#using-url-filters-in-search-forms)
 
 The following applies to advanced search and component searches from 5.21.
 
