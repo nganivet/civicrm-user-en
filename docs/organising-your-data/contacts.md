@@ -166,6 +166,12 @@ or **Postal Greeting Formats** or **Addressee Formats**.
 Different formats can also be selected for each contact and can also be
 customised on a contact per contact basis. 
 
+#### Demographics and deceased / closed contacts
+
+For Individuals, you can record birth date, gender, if they are deceased
+and when they died. You can record that Organizations or Households are 
+closed by clicking to edit the block that contains Nickname and Legal Name.
+
 ### Relationships tab
 
 Relationships are connections between contact records in your database.
