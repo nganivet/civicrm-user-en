@@ -35,7 +35,7 @@ For custom field sets which are displayed inline, this name appears as the legen
 
 ### Used For
 
-You can use this option to ensure that the fields appear only where they are relevant. The choices are:
+You can use this option to ensure that the fields appear only where they are relevant. Some of the options are below, but you can add custom fields to more than 20 different entities.
 
 -   **Activity:** fields that may be assigned to all activities or to a specific activity type, such as Meeting or Phone Call.
 -   **Addresses:** creates an address block, which allows the administrator to create additional fields related to an address.
