@@ -65,6 +65,7 @@ nav:
     - 'External reporting': 'reporting/external_reporting.md'
     - 'Search Kit':
           - 'Introduction to Search Kit': 'searching/searchkit/what-is-searchkit.md'
+          - 'Search Displays': 'searching/searchkit/search-displays.md'
           - 'Search For': 'searching/searchkit/search_for.md'
           - 'With (Optional) / With (Required) / Without': 'searching/searchkit/with_without.md'
           - 'Group By': 'searching/searchkit/group_by.md'
