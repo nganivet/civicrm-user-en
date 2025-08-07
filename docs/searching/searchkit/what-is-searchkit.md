@@ -2,7 +2,8 @@
 
 ## About
 
-SearchKit is a powerful search query builder with extensive options for displaying results. It is appropriate for site builders, power users and developers but non-technical staff are likely to need training or to spend significant time learning the interface. Alternatively a more experienced user or developer may create SearchKit searches and make them available to other users via the menu system or as a dashlet on the main CiviCRM screen.
+SearchKit is a powerful search query builder with extensive options for displaying results. It is appropriate for site builders, power users and developers but non-technical staff are likely to need training or to spend significant time learning the interface.
+Alternatively a more experienced user or developer may create [Search Displays](search-displays.md) and make them available to other users via the menu system or as a dashlet on the main CiviCRM screen.
 
 Searches built and saved in SearchKit can be targeted for use by different roles of staff users as well as unauthenticated end users.
 
@@ -128,12 +129,6 @@ country) and the joined address and you need to match the field you pick up with
 joined in and 'Address (primary) Country' is the primary address
 
 ![Addresses](../../img/search_kit_intro_addresses.png)
-
-### SearchDisplays
-
-One search can have many Search Displays - although most often you will have zero or one. Search Displays are where
-you configure things like links, specify fields to be editable or change the title of fields.
-Your Search must have a search display if you want to add a Form.
 
 ### Forms
 
