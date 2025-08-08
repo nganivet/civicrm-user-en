@@ -117,7 +117,7 @@ This method also works if the default is being specified in the URL for a field 
 
 ## Setting up forms to work with 'secret links' (similar to the use of checksums for other CiviCRM forms)
 
-CiviCRM has long offered a solution for sending out emails from CiviCRM which contain the Contact ID and a unique checksum so that users can arrive at forms as if logged in, and hence with the ability to see pre-filled data on that form (read more about Checksum Tokens [here](/common-workflows/tokens-and-mail-merge/#checksum)).
+CiviCRM has long offered a solution for sending out emails from CiviCRM which contain the Contact ID and a unique checksum so that users can arrive at forms as if logged in, and hence with the ability to see pre-filled data on that form (read more about Checksum Tokens [here](/common-workflows/tokens-and-mail-merge.md#checksum)).
 
 For achieving the same with Form Builder there are a number of Form and Individual settings that need to be used for this to work. These recommendations for options to configure on a form for page-level auth on 5.79 were originally published [here](https://lab.civicrm.org/dev/core/-/issues/4462#note_172996):
 

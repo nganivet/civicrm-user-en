@@ -58,7 +58,7 @@ items on the screen.
 To the far-left of the navigation menu is the [Quick Search] (https://docs.civicrm.org/user/en/latest/the-user-interface/searching/#quick-search) field. See the
 *Searching* chapter for more details. 
 
-## The home dashboard & dashlets
+## The home dashboard & dashlets {:#dashlets}
 
 When you first log into CiviCRM, the first page that you will see is the
 dashboard (CiviCRM Home). The dashboard allows you to see important

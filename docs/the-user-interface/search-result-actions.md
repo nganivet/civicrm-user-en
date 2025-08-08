@@ -13,7 +13,7 @@ The following “Action” options will appear for Contact entity searches.
 ![Select Results](../img/the-user-interface/search-result-actions/search-result-actions-01-select-results.png)
 
 * **Add activity** - Allows you to add an [Activity](../organising-your-data/activities.md) to the selected contact records
-* **Communication preferences - alter** - Modify preferences, adding or removing options. For example, if “No bulk emails (User Opt Out)” is selected, the contact will be automatically excluded from future email communications out of CiviCRM. [Learn more about Communication Preferences](../organising-your-data/contacts/#communication-preferences-and-privacy-options.md).
+* **Communication preferences - alter** - Modify preferences, adding or removing options. For example, if “No bulk emails (User Opt Out)” is selected, the contact will be automatically excluded from future email communications out of CiviCRM. [Learn more about Communication Preferences](../organising-your-data/contacts.md#communication-preferences-and-privacy-options).
 
 ![Communication Preferences](../img/the-user-interface/search-result-actions/search-result-actions-02-communication-preferences.png)
 
@@ -31,7 +31,7 @@ The following “Action” options will appear for Contact entity searches.
 * **Group - add contacts** - Add contacts to an existing group or create a new group. [Learn more about Groups](../organising-your-data/groups-and-tags.md).
 * **Group - remove contacts** - Select from your list of existing groups to remove contacts in bulk.
 * **Mailing labels - print** - Select a label format from the dropdown list to generate labels for a bulk print communication directly from the system. [Learn more about postal mailings in CiviCRM](../common-workflows/postal-mail-communications.md). 
-* **Print/merge document** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge Documents](../common-workflows/postal-mail-communications/#print-merge-document).
+* **Print/merge document** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge Documents](../common-workflows/postal-mail-communications.md#print-merge-document).
 * **Profile Update** - In order to update multiple contacts you must select contacts of the same basic type (e.g. all Individuals OR all Organizations...). 
 * **Tag - Add/Remove Tags** - New tags cannot be created from this action. You can select from existing tags in the system. [Learn more about Tags](../organising-your-data/groups-and-tags/#tags).
 Update Contacts - Select the data field(s) you’d like to update for all contacts selected. These changes will apply to all contacts selected.
@@ -54,8 +54,8 @@ The following “Action” options will appear for Contribution entity searches.
 
 ![Find Contributions Error Message](../img/the-user-interface/search-result-actions/search-result-actions-06-find-contributions-error.png)
 
-* **Thank-you letters - print or email** - Email thank you letters directly from CiviCRM or create pdf merge letters for the selected contacts. [Learn more about Print/Merge Documents](../organising-your-data/profiles/#updating-multiple-records-at-the-same-time).
-* **Update multiple contributions** - You will need to create a Profile containing the Contribution fields you want to edit before you can use Update multiple contributions. Navigate to Administer CiviCRM > Customize Data and Screens > CiviCRM Profile to configure a Profile. [Learn more about using Profiles for updating information](../organising-your-data/profiles/#updating-multiple-records-at-the-same-time).
+* **Thank-you letters - print or email** - Email thank you letters directly from CiviCRM or create pdf merge letters for the selected contacts. [Learn more about Print/Merge Documents](../organising-your-data/profiles.md#updating-multiple-records-at-the-same-time).
+* **Update multiple contributions** - You will need to create a Profile containing the Contribution fields you want to edit before you can use Update multiple contributions. Navigate to Administer CiviCRM > Customize Data and Screens > CiviCRM Profile to configure a Profile. [Learn more about using Profiles for updating information](../organising-your-data/profiles.md#updating-multiple-records-at-the-same-time).
 
 
 ## Participant Search - Actions
@@ -68,10 +68,10 @@ The following “Action” options will appear for Participant entity searches.
 * **Group - add contacts** - Add contacts to an existing group or create a new group. [Learn more about Groups](../organising-your-data/groups-and-tags.md).
 * **Group - create smart group** -  Smart groups are saved search results based on defined criteria, similar to a query. The advantage of a smart group is that the system will rerun the query using the criteria you have defined each time you open the smart group. This is particularly helpful for complex search criteria that you need to view on a regular basis. Even if only a few contacts have been selected from the search results, all contacts that meet the criteria specified will be in the group. [Learn more about Smart Groups](../organising-your-data/smart-groups.md).
 * **Name badges print** - Select the type of badge you require and a printable PDF will be generated with the names of the selected participants. Learn more about Event Badges.
-* **PDF letter - print for participants** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge documents](../common-workflows/postal-mail-communications/#print-merge-document).
+* **PDF letter - print for participants** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge documents](../common-workflows/postal-mail-communications.md#print-merge-document).
 * **Participant status - change** - When using this feature emails will be sent to participants when the status is changed from one which belongs to the pending class (eg Pending (pay later), Pending from approval) to either Registered or Attended(positive class). Emails will also be sent if the status is changed to Expired or Canceled.
 * **Print selected rows** - This prints what is shown on the screen for the rows you have selected.
-* **Update multiple participants** - This feature is useful if you wish to edit multiple fields for multiple participants in a table grid layout. Note that you must create the profile set you wish to use before implementing this action. [Learn more about using Profiles for updating information](../organising-your-data/profiles/#updating-multiple-records-at-the-same-time).
+* **Update multiple participants** - This feature is useful if you wish to edit multiple fields for multiple participants in a table grid layout. Note that you must create the profile set you wish to use before implementing this action. [Learn more about using Profiles for updating information](../organising-your-data/profiles.md#updating-multiple-records-at-the-same-time).
 
 
 ## Activities Search - Actions
@@ -82,10 +82,10 @@ The following “Action” options will appear for Activity entity searches.
 * **Email - send now (to 50 or less)** - As long as you are contacting fewer than 50 recipients and you don't need to track whether recipients opened the email or clicked on any links, the Send Email action is quicker and easier than sending a mass mailing in CiviMail. [Learn more about small group emails](https://docs.civicrm.org/user/en/latest/email/what-you-need-to-know/#when-to-use-the-send-email-action).
 * **Export activities** - This allows you to export a predefined set of fields (export mapping) or create your export mapping that can be saved for reuse. The software exports to CSV format, which can be easily opened in standard spreadsheet software or directly used for mail merges.
 * **Print selected rows** - This prints what is shown on the screen for the rows you have selected.
-* **Print/merge Document** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge documents](https://docs.civicrm.org/user/en/latest/common-workflows/postal-mail-communications/#print-merge-document).
+* **Print/merge Document** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge documents](https://docs.civicrm.org/user/en/latest/common-workflows/postal-mail-communications.md#print-merge-document).
 * **Tag - add to activities** - Add one or multiple tags to Activity records.
 * **Tag - remove from activities** - Remove one or more tags from Activity records.
-* **Update multiple activities** - To use action you will first need to create a Profile containing the Activity fields you want to edit before you can use Update multiple activities. [Learn more about using Profiles to update multiple activity records](../organising-your-data/profiles/#updating-multiple-records-at-the-same-time).
+* **Update multiple activities** - To use action you will first need to create a Profile containing the Activity fields you want to edit before you can use Update multiple activities. [Learn more about using Profiles to update multiple activity records](../organising-your-data/profiles.md#updating-multiple-records-at-the-same-time).
 
 
 ## Member Search - Actions
@@ -98,6 +98,6 @@ The following “Action” options will appear for Member entity searches.
 * **Group - create smart group** - This will create a saved search query, which can be used for mailings or as a filter in future searches or reports. Even if only a few contacts have been selected from the search results, all contacts that meet the criteria specified will be in the group. [Learn more about Smart Groups](../organising-your-data/smart-groups.md).
 * **Mailing labels - print** - Select a label format from the dropdown list to generate labels for a bulk print communication directly from the system. [Learn more about postal mailings in CiviCRM](../common-workflows/postal-mail-communications.md). 
 * **Print selected rows** - This prints what is shown on the screen for the rows you have selected.
-* **Print/merge document for memberships** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge documents](../common-workflows/postal-mail-communications/#print-merge-document).
-* **Update multiple memberships** - To use this feature you will need to first create a Profile containing the Membership fields you want to edit before you can use Update multiple memberships. [Learn more about using Profiles to update membership information](../organising-your-data/profiles/#updating-multiple-records-at-the-same-time_1).
+* **Print/merge document for memberships** - Create merge letters directly from the interface. You can insert tokens representing fields in the database into your letter, optionally save as a template, and output to PDF, HTML, Word (.docx), or Open Document (.odt) format. [Learn more about Print/Merge documents](../common-workflows/postal-mail-communications.md#print-merge-document).
+* **Update multiple memberships** - To use this feature you will need to first create a Profile containing the Membership fields you want to edit before you can use Update multiple memberships. [Learn more about using Profiles to update membership information](../organising-your-data/profiles.md#updating-multiple-records-at-the-same-time_1).
 

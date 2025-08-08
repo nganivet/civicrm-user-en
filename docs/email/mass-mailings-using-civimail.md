@@ -6,7 +6,7 @@ to your mailing, process bounces, and allow people to unsubscribe from
 your mailings. These benefits will be discussed later; first we will deal with
 creating and sending a mass mailing.
 
-## Choosing recipients: Groups versus search results
+## Choosing recipients: Groups versus search results {:#choosing-recipients-group-vs-search}
 
 There are two ways to select the recipients for your mass mailing: sending to
 existing Groups or sending to search results. Most steps to create a
@@ -52,7 +52,7 @@ one and call it something like "Miscellaneous Mail Unsubscribes". You
 could then add that Group to other future mailings to ensure that the
 people who have unsubscribed are excluded from those future mailings.
 
-## Choosing recipients: When mailing recipients are set
+## Choosing recipients: When mailing recipients are set {:#choosing-recipients-when-set}
 
 When you submit a mailing, the list of recipients is set based on which contacts are members of the mailing's groups at that moment. Even if the mailing is scheduled for a month in the future, the list of recipients won't change after it has been scheduled. However, any contacts who are opted out, marked do not email, deceased, deleted or whose email is on hold at the time of sending will not received the mailing.
 
@@ -75,7 +75,7 @@ You will see the following screen.
 ![Bulk email based on search results](../img/email-compose-search-based-mailing.png)
 
 These are two screens are very similar, however, as described in
-[Choosing recipients: Groups versus search results](#choosing-recipients-groups-versus-search-results),
+[Choosing recipients: Groups versus search results](#choosing-recipients-group-vs-search),
 for the search-based mailing you must choose an Unsubscribe Group and
 the "Search Results" group is included in (and cannot be removed from) the Recipients list. (Also, the HTML
 pane is open by default. It was closed to fit the bottom buttons into these images.)
@@ -156,7 +156,7 @@ to access **Edit Options**.
 
 **Unsubscribe Group** (for search-based mailings only): This should be
 chosen carefully. It may help to read through the example of a search-based
-mailing in [Choosing recipients: Groups versus search results](#Choosing recipients: Groups versus search results).
+mailing in [Choosing recipients: Groups versus search results](#choosing-recipients-group-vs-search).
 
 **Subject**: is the subject in your sent emails. You can include
 [tokens](../common-workflows/tokens-and-mail-merge.md)

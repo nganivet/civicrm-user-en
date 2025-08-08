@@ -198,7 +198,7 @@ Retrieves geocodes (lat and long) and / or parses street addresses (populates st
 
 ### Job.group_cache_flush {:#job_group_cache_flush}
 
-This job purges aged [smart group](../organising-your-data/smart-groups.md) cache data (based on the timeout value). Sites can decide whether they want this job and / or the [group cache rebuild](#job.group_rebuild) job to run. Generally performance is better when old caches are cleared out prior to any attempt to rebuild them (whether on demand or otherwise).
+This job purges aged [smart group](../organising-your-data/smart-groups.md) cache data (based on the timeout value). Sites can decide whether they want this job and / or the [group cache rebuild](#job_group_rebuild) job to run. Generally performance is better when old caches are cleared out prior to any attempt to rebuild them (whether on demand or otherwise).
 
 * Name of scheduled job created by default: *(none)*
 * Recommended frequency: always
@@ -209,7 +209,7 @@ This job purges aged [smart group](../organising-your-data/smart-groups.md) cach
 Rebuilds the [smart group](../organising-your-data/smart-groups.md) cache. This builds the cache for any smart groups for whom it is empty. If you do not run this it will build groups on demand. Building on demand is more efficient except for 2 operations; viewing the count on manage groups page for all groups and being able to expand the smart groups tab on an individual contact record. If these are important to you then enable this job but expect it to have performance impacts unless you have only a few small smart groups.
 
 !!! note 
-    You can [disable the ability to expand the smart group tab on the contact record](../customizing-the-user-interface/#changing-display-preferences) and this is recommended for medium sized site (e.g 50k contacts) and larger.
+    You can [disable the ability to expand the smart group tab on the contact record](customizing-the-user-interface.md#changing-display-preferences) and this is recommended for medium sized site (e.g 50k contacts) and larger.
 
 * Name of scheduled job created by default: Rebuild Smart Group Cache
 * Recommended frequency: never
